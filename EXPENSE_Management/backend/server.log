@@ -1,0 +1,22 @@
+2025-07-29 18:32:12,960 - db_helper - INFO - delete_expenses_for_date called with 2024-08-28
+2025-07-29 18:32:13,242 - db_helper - INFO - insert_expense called with date: 2024-08-28, amount: 2000.0, category: shopping, notes: bought baby yoda
+2025-07-29 18:32:13,260 - db_helper - INFO - insert_expense called with date: 2024-08-28, amount: 50.0, category: Food, notes: ate somosa chat
+2025-07-30 12:39:39,227 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 13:00:40,854 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 15:19:25,593 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 15:57:08,312 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-07-30 16:55:58,817 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 16:30:58,576 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 16:40:03,833 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 17:13:57,928 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-08-05 17:17:55,044 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-08-05 17:26:41,144 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 17:27:09,808 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 17:27:11,913 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-08-05 18:08:51,540 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 18:12:37,307 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 18:12:38,841 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 18:12:40,923 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-04
+2025-08-05 20:32:49,049 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-05 21:01:30,524 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-06 00:01:42,008 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
